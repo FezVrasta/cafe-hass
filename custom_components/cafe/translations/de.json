@@ -1,0 +1,14 @@
+{
+  "config": {
+    "title": "C.A.F.E.",
+    "step": {
+      "user": {
+        "title": "C.A.F.E. einrichten",
+        "description": "C.A.F.E. ist ein visueller Automationseditor für Home Assistant. Damit kannst du deine Automationen in einem grafischen Ablaufeditor erstellen und verwalten.\n\nKlicke auf „Senden“, um C.A.F.E. zu Home Assistant hinzuzufügen."
+      }
+    },
+    "abort": {
+      "already_configured": "C.A.F.E. ist bereits konfiguriert"
+    }
+  }
+}
